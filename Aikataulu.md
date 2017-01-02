@@ -1,6 +1,6 @@
 # Viikko 1: 
 
-* Palautus 1: maanantai 7.11. klo 10:00
+* Palautus 1: maanantai 23.1. klo 10:00
     * Aihe, käytettävä ohjelmointikieli ja työn laajuus päätetty. 
         * Juttele tarvittaessa ohjaajan kanssa. Jos toteutat jonkin valmiista aiheista Javalla ja kaikki on selvää, voit siirtyä suoraan määrittelydokumentin kirjoittamiseen. Jos haluat toteuttaa työn 5 op laajuisena, omasta aiheesta tai erikoisemmalla kielellä, kannattaa asiasta jutella ennen palautuksen tekemistä.
     * Dokumentaatio: Määrittelydokumentti valmis. 
@@ -10,7 +10,7 @@
 
 # Viikko 2:
 
-* Palautus 2: maanantai 14.11. klo 10:00
+* Palautus 2: maanantai 30.1. klo 10:00
     * Dokumentaatio: Kirjoitettu koodi täysin kommentoitua (esim. Javalla tehdyssä työssä Javadoc-kommentit)
     * Viikkoraportti numero 2: ks. [Palautukset](Palautukset)
     * Ohjelma: Aloitettu ydinalueen toteutus käyttäen tarvittaessa esim. Javan valmiita tietorakenteita (ArrayList, HashMap yms.). Nämä korvataan myöhemmin omilla tietorakenteilla, mutta useissa tapauksissa ohjelman toteutus on helpompi aloittaa jostain muusta kuin tietorakenteista.
@@ -21,7 +21,7 @@
 * Ensimmäiset vertaisarvioinnit jaetaan viikon palautuksen jälkeen. Katso tiralabtoolista linkki katselmoitavaan repoon.
 * Salli issuet vertaisarviointia varten, katso [Issueiden luonnin salliminen repoon](Issueiden-luonnin-salliminen-repoon)
 
-* Palautus 3: maanantai 21.11. klo 10:00
+* Palautus 3: maanantai 6.2. klo 10:00
     * Dokumentaatio: Kirjoitettu koodi kommentoitu.
     * Viikkoraportti numero 3
     * Ohjelma: Ohjelman ydinalue edennyt, aloitettu mahdollisesti jo omien tietorakenteiden toteutus.
@@ -30,7 +30,7 @@
 # Viikko 4:
 * Toiset vertaisarvioinnit jaetaan viikon palautuksen jälkeen
 
-* Palautus 4: maanantai 28.11. klo 10:00
+* Palautus 4: maanantai 13.2. klo 10:00
     * Ensimmäinen vertaisarviointi tehtynä (Löydät linkin katselmoitavaan repoon tiralabtoolista)
     * Dokumentaatio: Koodi kommentoitua. Aloitettu kirjoittamaan toteutus- ja testausdokumentaatiota.
     * Viikkoraportti numero 4
@@ -45,16 +45,16 @@
 
 # Viikko 6:
 
-* Palautus 5: maanantai 12.12. klo 10:00
+* Palautus 5: maanantai 27.2. klo 10:00
    * Dokumentaatio: Kirjoitettu koodi kommentoitua. Toteutus- ja testausdokumentaatiota kirjoitettu.
    * Viikkoraportti numero 5
    * Ohjelma: Tietorakenteet ja algoritmit toteutettu itse. 
    * Testaus: Koodin *kattava* yksikkötestaus. Suorituskykytestausta tehty.
    * Toinen vertaisarviointi tehtynä
 
-## Demotilaisuus ke 14.12 klo 16-18 luokassa DK117
+## Demotilaisuus TBD
 
-# LOPULLINEN PALAUTUS perjantai 16.12. klo 10:00
+# LOPULLINEN PALAUTUS perjantai 10.3. klo 23:59
 * Dokumentaatio: 
     * 100% kommentoitu koodi (jos käytit Javaa, generoi Javadoc ja lisää palautukseen)
     * Valmiit dokumentit:
