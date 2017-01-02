@@ -4,7 +4,7 @@
 * Saska Dönges, saskeli@ircnet, (etunimi@cs.helsinki.fi)
 
 ## Aloitustilaisuus
-Kaikille pakollinen aloitustilaisuus tiistaina 18.1. klo 14-16 luokassa B119. Jos et pääse paikalle, ota yhteyttä ohjaajaan. 
+Kaikille pakollinen aloitustilaisuus keskiviikkona 18.1. klo 14-16 luokassa B119. Jos et pääse paikalle, ota yhteyttä ohjaajaan. 
 
 ## IRC
 Kurssin IRC-kanava on **#tiralabra2017** @IRCnet.
