@@ -40,8 +40,12 @@
  
 # Viikko 5:
 
-* Jos haluat palautetta myös tällä viikolla, laita viestiä tai tule kysymään ohjausaikoina
-
+* Palautus 5: maanantai 20.2. klo 10:00
+   * Toinen vertaisarviointi tehtynä
+   * Dokumentaatio: Koodi kommentoitua. Aloitettu kirjoittamaan toteutus- ja testausdokumentaatiota.
+   * Viikkoraportti numero 4
+   * Ohjelma: Ohjelman ydintoiminta valmis. Omia tietorakenteita aloitettu.
+   * Testaus: Koodin *kattava* yksikkötestaus. Aloitettu suorituskyky- tai muu aiheeseen sopiva testaus.
 
 # Viikko 6:
 
