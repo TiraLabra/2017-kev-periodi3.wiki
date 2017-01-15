@@ -38,21 +38,21 @@ Opiskelija, joka haluaa suorittaa kurssin viiden opintopisteen arvoisesti keskus
 * Voiko algoritmin aikavaativuutta parantaa lisäämällä tilavaativuutta? Miten?
 
 ## Arvosteluperusteet 
-* Ohjelma: 32 p
-   * Toimivuus ja ominaisuudet 12 p
+* Ohjelma: 30 p
+   * Toimivuus ja ominaisuudet 10 p
    * Testaus 10 p
    * Dokumentoiva koodi (JavaDoc sekä itsedokumentoiva) 5 p
    * Ohjelmakoodin selkeys 5 p
 
-* Dokumentaatio 11 p
+* Dokumentaatio 10 p
    * Aiheen määrittely 2p
    * Ongelman toteutus 3p
-   * Testaus 4p (myös suorituskykytestaus!)
+   * Testaus 3p (myös suorituskykytestaus!)
    * Käyttöohje 2p
 
-* Arvostelu kurssin aikana 17p
+* Arvostelu kurssin aikana 20p
     * Vertaisarvioinnit 2 * 2p = 4p
-    * Viikkopalautukset 1p +  4 x 3p = 13 p
+    * Viikkopalautukset 1p +  5 x 3p = 13 p
 
 (Yhteensä 60 p)
 
