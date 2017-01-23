@@ -52,7 +52,7 @@ Opiskelija, joka haluaa suorittaa kurssin viiden opintopisteen arvoisesti keskus
 
 * Arvostelu kurssin aikana 20p
     * Vertaisarvioinnit 2 * 2p = 4p
-    * Viikkopalautukset 1p +  5 x 3p = 13 p
+    * Viikkopalautukset 1p +  5 x 3p = 16 p
 
 (Yhteensä 60 p)
 
