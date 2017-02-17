@@ -56,7 +56,10 @@
    * Testaus: Koodin *kattava* yksikkötestaus. Suorituskykytestausta tehty.
    * Toinen vertaisarviointi tehtynä
 
-## Demotilaisuus TBD
+## Demotilaisuus
+
+* Exactumin luokassa B119, torstaina 2.3. kello 14.
+* Ota yhteyttä ohjaajaan jos et pääse paikalle.
 
 # LOPULLINEN PALAUTUS perjantai 10.3. klo 23:59
 * Dokumentaatio: 
