@@ -43,7 +43,7 @@
 * Palautus 5: maanantai 20.2. klo 10:00
    * Toinen vertaisarviointi tehtynä
    * Dokumentaatio: Koodi kommentoitua. Aloitettu kirjoittamaan toteutus- ja testausdokumentaatiota.
-   * Viikkoraportti numero 4
+   * Viikkoraportti numero 5
    * Ohjelma: Ohjelman ydintoiminta valmis. Omia tietorakenteita aloitettu.
    * Testaus: Koodin *kattava* yksikkötestaus. Aloitettu suorituskyky- tai muu aiheeseen sopiva testaus.
 
@@ -51,7 +51,7 @@
 
 * Palautus 5: maanantai 27.2. klo 10:00
    * Dokumentaatio: Kirjoitettu koodi kommentoitua. Toteutus- ja testausdokumentaatiota kirjoitettu.
-   * Viikkoraportti numero 5
+   * Viikkoraportti numero 6
    * Ohjelma: Tietorakenteet ja algoritmit toteutettu itse. 
    * Testaus: Koodin *kattava* yksikkötestaus. Suorituskykytestausta tehty.
    * Toinen vertaisarviointi tehtynä
