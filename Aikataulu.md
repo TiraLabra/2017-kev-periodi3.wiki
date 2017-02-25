@@ -49,12 +49,11 @@
 
 # Viikko 6:
 
-* Palautus 5: maanantai 27.2. klo 10:00
+* Palautus 6: maanantai 27.2. klo 10:00
    * Dokumentaatio: Kirjoitettu koodi kommentoitua. Toteutus- ja testausdokumentaatiota kirjoitettu.
    * Viikkoraportti numero 6
    * Ohjelma: Tietorakenteet ja algoritmit toteutettu itse. 
    * Testaus: Koodin *kattava* yksikkötestaus. Suorituskykytestausta tehty.
-   * Toinen vertaisarviointi tehtynä
 
 ## Demotilaisuus
 
